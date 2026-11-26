@@ -1,0 +1,19 @@
+name: Update the website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask AudioLibreLab.github.io to rebuild
+        env:
+          GH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::SITE_DISPATCH_TOKEN is not set: the website is not rebuilt."
+            exit 0
+          fi
+          gh api repos/AudioLibreLab/AudioLibreLab.github.io/dispatches \
+            -f event_type=music-notes-updated
