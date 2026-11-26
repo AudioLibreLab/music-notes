@@ -6,6 +6,8 @@ Generators for the figures and sheets of this repository.
 
 ```sh
 python3 scale_diagrams.py ../harmony/img   # SVG figures of the scales
+python3 fretboard_diagram.py ../guitar/img/fretboard-natural-notes.svg guitar
+python3 fretboard_diagram.py ../bass/img/fretboard-natural-notes.svg bass
 ```
 
 ## Arpeggio sheets

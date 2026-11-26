@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 192" font-family="system-ui, sans-serif" font-size="14">
+<rect width="800" height="192" rx="8" fill="#ffffff"/>
+<circle cx="200.0" cy="81.0" r="7" fill="#e8e8e8"/>
+<circle cx="320.0" cy="81.0" r="7" fill="#e8e8e8"/>
+<circle cx="440.0" cy="81.0" r="7" fill="#e8e8e8"/>
+<circle cx="560.0" cy="81.0" r="7" fill="#e8e8e8"/>
+<circle cx="740.0" cy="47.0" r="7" fill="#e8e8e8"/>
+<circle cx="740.0" cy="115.0" r="7" fill="#e8e8e8"/>
+<line x1="50" y1="30" x2="50" y2="132" stroke="#111" stroke-width="6"/>
+<text x="22" y="166" text-anchor="middle" fill="#777" font-size="12">open</text>
+<line x1="110" y1="30" x2="110" y2="132" stroke="#999" stroke-width="2"/>
+<text x="80.0" y="166" text-anchor="middle" fill="#777" font-size="12">1</text>
+<line x1="170" y1="30" x2="170" y2="132" stroke="#999" stroke-width="2"/>
+<text x="140.0" y="166" text-anchor="middle" fill="#777" font-size="12">2</text>
+<line x1="230" y1="30" x2="230" y2="132" stroke="#999" stroke-width="2"/>
+<text x="200.0" y="166" text-anchor="middle" fill="#777" font-size="12">3</text>
+<line x1="290" y1="30" x2="290" y2="132" stroke="#999" stroke-width="2"/>
+<text x="260.0" y="166" text-anchor="middle" fill="#777" font-size="12">4</text>
+<line x1="350" y1="30" x2="350" y2="132" stroke="#999" stroke-width="2"/>
+<text x="320.0" y="166" text-anchor="middle" fill="#777" font-size="12">5</text>
+<line x1="410" y1="30" x2="410" y2="132" stroke="#999" stroke-width="2"/>
+<text x="380.0" y="166" text-anchor="middle" fill="#777" font-size="12">6</text>
+<line x1="470" y1="30" x2="470" y2="132" stroke="#999" stroke-width="2"/>
+<text x="440.0" y="166" text-anchor="middle" fill="#777" font-size="12">7</text>
+<line x1="530" y1="30" x2="530" y2="132" stroke="#999" stroke-width="2"/>
+<text x="500.0" y="166" text-anchor="middle" fill="#777" font-size="12">8</text>
+<line x1="590" y1="30" x2="590" y2="132" stroke="#999" stroke-width="2"/>
+<text x="560.0" y="166" text-anchor="middle" fill="#777" font-size="12">9</text>
+<line x1="650" y1="30" x2="650" y2="132" stroke="#999" stroke-width="2"/>
+<text x="620.0" y="166" text-anchor="middle" fill="#777" font-size="12">10</text>
+<line x1="710" y1="30" x2="710" y2="132" stroke="#999" stroke-width="2"/>
+<text x="680.0" y="166" text-anchor="middle" fill="#777" font-size="12">11</text>
+<line x1="770" y1="30" x2="770" y2="132" stroke="#999" stroke-width="2"/>
+<text x="740.0" y="166" text-anchor="middle" fill="#777" font-size="12">12</text>
+<line x1="28" y1="30" x2="770" y2="30" stroke="#555" stroke-width="1.0"/>
+<line x1="28" y1="64" x2="770" y2="64" stroke="#555" stroke-width="1.4"/>
+<line x1="28" y1="98" x2="770" y2="98" stroke="#555" stroke-width="1.8"/>
+<line x1="28" y1="132" x2="770" y2="132" stroke="#555" stroke-width="2.2"/>
+<circle cx="22" cy="30" r="13" fill="#333333"/>
+<text x="22" y="35" text-anchor="middle" font-weight="700" fill="#ffffff">G</text>
+<circle cx="140.0" cy="30" r="13" fill="#333333"/>
+<text x="140.0" y="35" text-anchor="middle" font-weight="700" fill="#ffffff">A</text>
+<circle cx="260.0" cy="30" r="13" fill="#2e86c1"/>
+<text x="260.0" y="35" text-anchor="middle" font-weight="700" fill="#ffffff">B</text>
+<circle cx="320.0" cy="30" r="13" fill="#2e86c1"/>
+<text x="320.0" y="35" text-anchor="middle" font-weight="700" fill="#ffffff">C</text>
+<circle cx="440.0" cy="30" r="13" fill="#333333"/>
+<text x="440.0" y="35" text-anchor="middle" font-weight="700" fill="#ffffff">D</text>
+<circle cx="560.0" cy="30" r="13" fill="#2e86c1"/>
+<text x="560.0" y="35" text-anchor="middle" font-weight="700" fill="#ffffff">E</text>
+<circle cx="620.0" cy="30" r="13" fill="#2e86c1"/>
+<text x="620.0" y="35" text-anchor="middle" font-weight="700" fill="#ffffff">F</text>
+<circle cx="740.0" cy="30" r="13" fill="#333333"/>
+<text x="740.0" y="35" text-anchor="middle" font-weight="700" fill="#ffffff">G</text>
+<circle cx="22" cy="64" r="13" fill="#333333"/>
+<text x="22" y="69" text-anchor="middle" font-weight="700" fill="#ffffff">D</text>
+<circle cx="140.0" cy="64" r="13" fill="#2e86c1"/>
+<text x="140.0" y="69" text-anchor="middle" font-weight="700" fill="#ffffff">E</text>
+<circle cx="200.0" cy="64" r="13" fill="#2e86c1"/>
+<text x="200.0" y="69" text-anchor="middle" font-weight="700" fill="#ffffff">F</text>
+<circle cx="320.0" cy="64" r="13" fill="#333333"/>
+<text x="320.0" y="69" text-anchor="middle" font-weight="700" fill="#ffffff">G</text>
+<circle cx="440.0" cy="64" r="13" fill="#333333"/>
+<text x="440.0" y="69" text-anchor="middle" font-weight="700" fill="#ffffff">A</text>
+<circle cx="560.0" cy="64" r="13" fill="#2e86c1"/>
+<text x="560.0" y="69" text-anchor="middle" font-weight="700" fill="#ffffff">B</text>
+<circle cx="620.0" cy="64" r="13" fill="#2e86c1"/>
+<text x="620.0" y="69" text-anchor="middle" font-weight="700" fill="#ffffff">C</text>
+<circle cx="740.0" cy="64" r="13" fill="#333333"/>
+<text x="740.0" y="69" text-anchor="middle" font-weight="700" fill="#ffffff">D</text>
+<circle cx="22" cy="98" r="13" fill="#333333"/>
+<text x="22" y="103" text-anchor="middle" font-weight="700" fill="#ffffff">A</text>
+<circle cx="140.0" cy="98" r="13" fill="#2e86c1"/>
+<text x="140.0" y="103" text-anchor="middle" font-weight="700" fill="#ffffff">B</text>
+<circle cx="200.0" cy="98" r="13" fill="#2e86c1"/>
+<text x="200.0" y="103" text-anchor="middle" font-weight="700" fill="#ffffff">C</text>
+<circle cx="320.0" cy="98" r="13" fill="#333333"/>
+<text x="320.0" y="103" text-anchor="middle" font-weight="700" fill="#ffffff">D</text>
+<circle cx="440.0" cy="98" r="13" fill="#2e86c1"/>
+<text x="440.0" y="103" text-anchor="middle" font-weight="700" fill="#ffffff">E</text>
+<circle cx="500.0" cy="98" r="13" fill="#2e86c1"/>
+<text x="500.0" y="103" text-anchor="middle" font-weight="700" fill="#ffffff">F</text>
+<circle cx="620.0" cy="98" r="13" fill="#333333"/>
+<text x="620.0" y="103" text-anchor="middle" font-weight="700" fill="#ffffff">G</text>
+<circle cx="740.0" cy="98" r="13" fill="#333333"/>
+<text x="740.0" y="103" text-anchor="middle" font-weight="700" fill="#ffffff">A</text>
+<circle cx="22" cy="132" r="13" fill="#2e86c1"/>
+<text x="22" y="137" text-anchor="middle" font-weight="700" fill="#ffffff">E</text>
+<circle cx="80.0" cy="132" r="13" fill="#2e86c1"/>
+<text x="80.0" y="137" text-anchor="middle" font-weight="700" fill="#ffffff">F</text>
+<circle cx="200.0" cy="132" r="13" fill="#333333"/>
+<text x="200.0" y="137" text-anchor="middle" font-weight="700" fill="#ffffff">G</text>
+<circle cx="320.0" cy="132" r="13" fill="#333333"/>
+<text x="320.0" y="137" text-anchor="middle" font-weight="700" fill="#ffffff">A</text>
+<circle cx="440.0" cy="132" r="13" fill="#2e86c1"/>
+<text x="440.0" y="137" text-anchor="middle" font-weight="700" fill="#ffffff">B</text>
+<circle cx="500.0" cy="132" r="13" fill="#2e86c1"/>
+<text x="500.0" y="137" text-anchor="middle" font-weight="700" fill="#ffffff">C</text>
+<circle cx="620.0" cy="132" r="13" fill="#333333"/>
+<text x="620.0" y="137" text-anchor="middle" font-weight="700" fill="#ffffff">D</text>
+<circle cx="740.0" cy="132" r="13" fill="#2e86c1"/>
+<text x="740.0" y="137" text-anchor="middle" font-weight="700" fill="#ffffff">E</text>
+</svg>
