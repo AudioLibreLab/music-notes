@@ -19,6 +19,7 @@ bossa nova. Part of [AudioLibreLab](https://github.com/AudioLibreLab).
 - [Notes on the fretboard](guitar/fretboard-notes.md)
 - [Triads on the fretboard](guitar/triads.md)
 - [Pentatonic tricks for soloing](guitar/pentatonic-tricks.md)
+- [Singing your solos](guitar/singing-solos.md): ear training, from the voice to the fretboard
 - [Seventh-chord arpeggios](guitar/arpeggios.md) (printable PDF)
 
 ## Bass
